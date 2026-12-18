@@ -58,7 +58,7 @@ crm-clean push out/clean.csv --url https://api.example.com/contacts --batch-size
 ```python
 from crm_cleaner.pipeline import run
 
-clean, rejected, report = run(rows)   # rows: list[dict[str, str]]
+clean, rejected, report = run(rows)  # rows: list[dict[str, str]]
 print(report.summary())
 ```
 
